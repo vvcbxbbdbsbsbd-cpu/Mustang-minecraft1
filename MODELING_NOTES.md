@@ -1,7 +1,7 @@
 # Ford Mustang Shelby GT500 — smooth body and revised cockpit
 
 ## Visual revision
-- Kept the original dark Shelby GT500 silhouette, dual racing stripes, hood scoop, spoiler, rear diffuser and overall proportions.
+- Kept the original Shelby GT500 silhouette, dual racing stripes, hood scoop, spoiler and rear diffuser. Slightly lifted the graphite body brightness and sharpened the silver/chrome highlights without changing its dark overall look.
 - Replaced the large rectangular chassis/hood/door/roof slabs with a multi-section low-poly mesh shell and an arched roof crown. The body profile tapers at the nose and tail, has softer shoulders, and includes shaped wheel-arch cut-outs.
 - Added curved mesh fender lips around all four tyres; the wheel assemblies remain tucked inside the body.
 - Replaced flat glass blocks with thin, two-sided mesh panes fitted to the front/rear windshield frame rails and the side-window openings. The atlas glass swatch is translucent so the cockpit can be seen through the windscreen.
