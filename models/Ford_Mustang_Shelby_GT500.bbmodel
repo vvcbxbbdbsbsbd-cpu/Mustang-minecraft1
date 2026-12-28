@@ -5,7 +5,7 @@
     "box_uv": false,
     "uuid": "00000000-0000-4000-8000-0000000001f5"
   },
-  "name": "Ford Mustang Shelby GT500 • revised body, glass and full cockpit",
+  "name": "Ford Mustang Shelby GT500 • revised glass, wheel arches and cockpit v2",
   "model_identifier": "mustang_shelby_gt500",
   "visible_box": [
     3,
@@ -43703,13 +43703,13 @@
       "name": "Dashboard speaker housing -1",
       "type": "cube",
       "from": [
-        -6.2,
-        10,
+        -10,
+        8.45,
         -12.98
       ],
       "to": [
-        -3.8000000000000003,
-        12.8,
+        -7.6,
+        9.8,
         -12.2
       ],
       "autouv": 0,
@@ -43794,13 +43794,13 @@
       "name": "Speaker metallic rim -1",
       "type": "cube",
       "from": [
-        -6.04,
-        10.16,
+        -9.84,
+        8.55,
         -13.12
       ],
       "to": [
-        -3.98,
-        12.64,
+        -7.76,
+        9.68,
         -13.04
       ],
       "autouv": 0,
@@ -43885,13 +43885,13 @@
       "name": "Speaker mesh grille -1",
       "type": "cube",
       "from": [
-        -5.9,
-        10.3,
+        -9.7,
+        8.65,
         -13.17
       ],
       "to": [
-        -4.12,
-        12.5,
+        -7.92,
+        9.58,
         -13.12
       ],
       "autouv": 0,
@@ -43976,13 +43976,13 @@
       "name": "Speaker center cone -1",
       "type": "cube",
       "from": [
-        -5.32,
-        11,
+        -9.12,
+        8.9,
         -13.22
       ],
       "to": [
-        -4.720000000000001,
-        11.8,
+        -8.52,
+        9.35,
         -13.16
       ],
       "autouv": 0,
@@ -44067,13 +44067,13 @@
       "name": "Dashboard speaker housing 1",
       "type": "cube",
       "from": [
-        3.4,
-        10,
+        7.6,
+        8.45,
         -12.98
       ],
       "to": [
-        5.8,
-        12.8,
+        10,
+        9.8,
         -12.2
       ],
       "autouv": 0,
@@ -44158,13 +44158,13 @@
       "name": "Speaker metallic rim 1",
       "type": "cube",
       "from": [
-        3.56,
-        10.16,
+        7.76,
+        8.55,
         -13.12
       ],
       "to": [
-        5.62,
-        12.64,
+        9.84,
+        9.68,
         -13.04
       ],
       "autouv": 0,
@@ -44249,13 +44249,13 @@
       "name": "Speaker mesh grille 1",
       "type": "cube",
       "from": [
-        3.6999999999999997,
-        10.3,
+        7.92,
+        8.65,
         -13.17
       ],
       "to": [
-        5.48,
-        12.5,
+        9.7,
+        9.58,
         -13.12
       ],
       "autouv": 0,
@@ -44340,13 +44340,13 @@
       "name": "Speaker center cone 1",
       "type": "cube",
       "from": [
-        4.28,
-        11,
+        8.52,
+        8.9,
         -13.22
       ],
       "to": [
-        4.88,
-        11.8,
+        9.12,
+        9.35,
         -13.16
       ],
       "autouv": 0,
@@ -44796,12 +44796,12 @@
       "type": "cube",
       "from": [
         -2.1,
-        8.95,
+        8.25,
         -13.27
       ],
       "to": [
         -1.2,
-        9.8,
+        8.85,
         -13.14
       ],
       "autouv": 0,
@@ -44887,12 +44887,12 @@
       "type": "cube",
       "from": [
         -0.55,
-        8.95,
+        8.25,
         -13.27
       ],
       "to": [
         0.3500000000000001,
-        9.8,
+        8.85,
         -13.14
       ],
       "autouv": 0,
@@ -44978,12 +44978,12 @@
       "type": "cube",
       "from": [
         1,
-        8.95,
+        8.25,
         -13.27
       ],
       "to": [
         1.9000000000000001,
-        9.8,
+        8.85,
         -13.14
       ],
       "autouv": 0,
@@ -51069,6 +51069,3282 @@
       },
       "rescale": false,
       "visibility": true
+    },
+    {
+      "name": "Driver seat lower steel frame",
+      "type": "cube",
+      "from": [
+        -9.4,
+        5.1,
+        4.7
+      ],
+      "to": [
+        -3.6,
+        6,
+        12.8
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -6.5,
+        5.55,
+        8.75
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007d0",
+      "faces": {
+        "north": {
+          "uv": [
+            96,
+            32,
+            112,
+            48
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            96,
+            32,
+            112,
+            48
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            96,
+            32,
+            112,
+            48
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            96,
+            32,
+            112,
+            48
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            96,
+            32,
+            112,
+            48
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            96,
+            32,
+            112,
+            48
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver bucket seat base shell",
+      "type": "cube",
+      "from": [
+        -9.5,
+        5.8,
+        4.8
+      ],
+      "to": [
+        -3.5,
+        7.1,
+        12.8
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -6.5,
+        6.449999999999999,
+        8.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007d1",
+      "faces": {
+        "north": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver bucket seat cushion",
+      "type": "cube",
+      "from": [
+        -9.05,
+        6.7,
+        5.2
+      ],
+      "to": [
+        -3.95,
+        7.5,
+        12.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -6.5,
+        7.1,
+        8.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007d2",
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver seat back shell",
+      "type": "cube",
+      "from": [
+        -9.5,
+        7,
+        10
+      ],
+      "to": [
+        -3.5,
+        16.4,
+        13
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -6.5,
+        8.2,
+        10.5
+      ],
+      "rotation": [
+        -8,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007d3",
+      "faces": {
+        "north": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver seat back centre insert",
+      "type": "cube",
+      "from": [
+        -8.45,
+        8.2,
+        9.6
+      ],
+      "to": [
+        -4.55,
+        15.2,
+        10.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -6.5,
+        8.2,
+        10.5
+      ],
+      "rotation": [
+        -8,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007d4",
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver seat cushion centre insert",
+      "type": "cube",
+      "from": [
+        -8.4,
+        7.12,
+        5.7
+      ],
+      "to": [
+        -4.6,
+        7.62,
+        11.7
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -6.5,
+        7.37,
+        8.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007d5",
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver left side bolster",
+      "type": "cube",
+      "from": [
+        -9.75,
+        7.2,
+        8.5
+      ],
+      "to": [
+        -8.65,
+        15.5,
+        12.4
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -6.5,
+        8.2,
+        10.5
+      ],
+      "rotation": [
+        -8,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007d6",
+      "faces": {
+        "north": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver right side bolster",
+      "type": "cube",
+      "from": [
+        -4.35,
+        7.2,
+        8.5
+      ],
+      "to": [
+        -3.25,
+        15.5,
+        12.4
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -6.5,
+        8.2,
+        10.5
+      ],
+      "rotation": [
+        -8,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007d7",
+      "faces": {
+        "north": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver headrest shell",
+      "type": "cube",
+      "from": [
+        -8.6,
+        15.5,
+        11.3
+      ],
+      "to": [
+        -4.4,
+        18.5,
+        13
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -6.5,
+        17,
+        12.15
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007d8",
+      "faces": {
+        "north": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver headrest centre pad",
+      "type": "cube",
+      "from": [
+        -7.95,
+        16,
+        11.1
+      ],
+      "to": [
+        -5.05,
+        17.9,
+        11.7
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -6.5,
+        16.95,
+        11.399999999999999
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007d9",
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver left red seat piping",
+      "type": "cube",
+      "from": [
+        -9.35,
+        7.4,
+        8.6
+      ],
+      "to": [
+        -9.15,
+        14.8,
+        12.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -6.5,
+        8.2,
+        10.5
+      ],
+      "rotation": [
+        -8,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007da",
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver right red seat piping",
+      "type": "cube",
+      "from": [
+        -3.85,
+        7.4,
+        8.6
+      ],
+      "to": [
+        -3.65,
+        14.8,
+        12.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -6.5,
+        8.2,
+        10.5
+      ],
+      "rotation": [
+        -8,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007db",
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver seat front stitch line",
+      "type": "cube",
+      "from": [
+        -8.3,
+        7.56,
+        5.2
+      ],
+      "to": [
+        -4.7,
+        7.62,
+        5.45
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -6.5,
+        7.59,
+        5.325
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007dc",
+      "faces": {
+        "north": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver seat belt upper anchor",
+      "type": "cube",
+      "from": [
+        -3.8,
+        14,
+        12.6
+      ],
+      "to": [
+        -3.4,
+        15,
+        13.1
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -3.5999999999999996,
+        14.5,
+        12.85
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007dd",
+      "faces": {
+        "north": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver seat belt strap",
+      "type": "cube",
+      "from": [
+        -4.65,
+        7.3,
+        7.2
+      ],
+      "to": [
+        -4.15,
+        14.3,
+        12
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -4.4,
+        10.8,
+        9.5
+      ],
+      "rotation": [
+        0,
+        0,
+        -12
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007de",
+      "faces": {
+        "north": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver seat belt buckle",
+      "type": "cube",
+      "from": [
+        -5.5,
+        7.35,
+        6
+      ],
+      "to": [
+        -4.9,
+        8.05,
+        6.7
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -5.2,
+        7.7,
+        6.35
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007df",
+      "faces": {
+        "north": {
+          "uv": [
+            16,
+            16,
+            32,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            16,
+            16,
+            32,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            16,
+            16,
+            32,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            16,
+            16,
+            32,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            16,
+            16,
+            32,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            16,
+            16,
+            32,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver seat rail left",
+      "type": "cube",
+      "from": [
+        -8.9,
+        4.9,
+        6
+      ],
+      "to": [
+        -8.5,
+        5.45,
+        12
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -8.7,
+        5.175000000000001,
+        9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007e0",
+      "faces": {
+        "north": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Driver seat rail right",
+      "type": "cube",
+      "from": [
+        -4.5,
+        4.9,
+        6
+      ],
+      "to": [
+        -4.1,
+        5.45,
+        12
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        -4.3,
+        5.175000000000001,
+        9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007e1",
+      "faces": {
+        "north": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger seat lower steel frame",
+      "type": "cube",
+      "from": [
+        3.6,
+        5.1,
+        4.7
+      ],
+      "to": [
+        9.4,
+        6,
+        12.8
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.5,
+        5.55,
+        8.75
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007e2",
+      "faces": {
+        "north": {
+          "uv": [
+            96,
+            32,
+            112,
+            48
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            96,
+            32,
+            112,
+            48
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            96,
+            32,
+            112,
+            48
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            96,
+            32,
+            112,
+            48
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            96,
+            32,
+            112,
+            48
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            96,
+            32,
+            112,
+            48
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger bucket seat base shell",
+      "type": "cube",
+      "from": [
+        3.5,
+        5.8,
+        4.8
+      ],
+      "to": [
+        9.5,
+        7.1,
+        12.8
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.5,
+        6.449999999999999,
+        8.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007e3",
+      "faces": {
+        "north": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger bucket seat cushion",
+      "type": "cube",
+      "from": [
+        3.95,
+        6.7,
+        5.2
+      ],
+      "to": [
+        9.05,
+        7.5,
+        12.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.5,
+        7.1,
+        8.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007e4",
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger seat back shell",
+      "type": "cube",
+      "from": [
+        3.5,
+        7,
+        10
+      ],
+      "to": [
+        9.5,
+        16.4,
+        13
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.5,
+        8.2,
+        10.5
+      ],
+      "rotation": [
+        -8,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007e5",
+      "faces": {
+        "north": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger seat back centre insert",
+      "type": "cube",
+      "from": [
+        4.55,
+        8.2,
+        9.6
+      ],
+      "to": [
+        8.45,
+        15.2,
+        10.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.5,
+        8.2,
+        10.5
+      ],
+      "rotation": [
+        -8,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007e6",
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger seat cushion centre insert",
+      "type": "cube",
+      "from": [
+        4.6,
+        7.12,
+        5.7
+      ],
+      "to": [
+        8.4,
+        7.62,
+        11.7
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.5,
+        7.37,
+        8.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007e7",
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger left side bolster",
+      "type": "cube",
+      "from": [
+        3.25,
+        7.2,
+        8.5
+      ],
+      "to": [
+        4.35,
+        15.5,
+        12.4
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.5,
+        8.2,
+        10.5
+      ],
+      "rotation": [
+        -8,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007e8",
+      "faces": {
+        "north": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger right side bolster",
+      "type": "cube",
+      "from": [
+        8.65,
+        7.2,
+        8.5
+      ],
+      "to": [
+        9.75,
+        15.5,
+        12.4
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.5,
+        8.2,
+        10.5
+      ],
+      "rotation": [
+        -8,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007e9",
+      "faces": {
+        "north": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger headrest shell",
+      "type": "cube",
+      "from": [
+        4.4,
+        15.5,
+        11.3
+      ],
+      "to": [
+        8.6,
+        18.5,
+        13
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.5,
+        17,
+        12.15
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007ea",
+      "faces": {
+        "north": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            48,
+            16,
+            64,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger headrest centre pad",
+      "type": "cube",
+      "from": [
+        5.05,
+        16,
+        11.1
+      ],
+      "to": [
+        7.95,
+        17.9,
+        11.7
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.5,
+        16.95,
+        11.399999999999999
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007eb",
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            16,
+            48,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger left red seat piping",
+      "type": "cube",
+      "from": [
+        3.65,
+        7.4,
+        8.6
+      ],
+      "to": [
+        3.85,
+        14.8,
+        12.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.5,
+        8.2,
+        10.5
+      ],
+      "rotation": [
+        -8,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007ec",
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger right red seat piping",
+      "type": "cube",
+      "from": [
+        9.15,
+        7.4,
+        8.6
+      ],
+      "to": [
+        9.35,
+        14.8,
+        12.2
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.5,
+        8.2,
+        10.5
+      ],
+      "rotation": [
+        -8,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007ed",
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            16,
+            16,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger seat front stitch line",
+      "type": "cube",
+      "from": [
+        4.7,
+        7.56,
+        5.2
+      ],
+      "to": [
+        8.3,
+        7.62,
+        5.45
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        6.5,
+        7.59,
+        5.325
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007ee",
+      "faces": {
+        "north": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger seat belt upper anchor",
+      "type": "cube",
+      "from": [
+        9.2,
+        14,
+        12.6
+      ],
+      "to": [
+        9.6,
+        15,
+        13.1
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        9.399999999999999,
+        14.5,
+        12.85
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007ef",
+      "faces": {
+        "north": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger seat belt strap",
+      "type": "cube",
+      "from": [
+        8.35,
+        7.3,
+        7.2
+      ],
+      "to": [
+        8.85,
+        14.3,
+        12
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.6,
+        10.8,
+        9.5
+      ],
+      "rotation": [
+        0,
+        0,
+        -12
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007f0",
+      "faces": {
+        "north": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger seat belt buckle",
+      "type": "cube",
+      "from": [
+        7.5,
+        7.35,
+        6
+      ],
+      "to": [
+        8.1,
+        8.05,
+        6.7
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        7.8,
+        7.7,
+        6.35
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007f1",
+      "faces": {
+        "north": {
+          "uv": [
+            16,
+            16,
+            32,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            16,
+            16,
+            32,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            16,
+            16,
+            32,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            16,
+            16,
+            32,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            16,
+            16,
+            32,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            16,
+            16,
+            32,
+            32
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger seat rail left",
+      "type": "cube",
+      "from": [
+        4.1,
+        4.9,
+        6
+      ],
+      "to": [
+        4.5,
+        5.45,
+        12
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        4.3,
+        5.175000000000001,
+        9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007f2",
+      "faces": {
+        "north": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
+    },
+    {
+      "name": "Passenger seat rail right",
+      "type": "cube",
+      "from": [
+        8.5,
+        4.9,
+        6
+      ],
+      "to": [
+        8.9,
+        5.45,
+        12
+      ],
+      "autouv": 0,
+      "color": 0,
+      "origin": [
+        8.7,
+        5.175000000000001,
+        9
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-0000000007f3",
+      "faces": {
+        "north": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "east": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "south": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "west": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "up": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        },
+        "down": {
+          "uv": [
+            80,
+            0,
+            96,
+            16
+          ],
+          "texture": 0,
+          "rotation": 0
+        }
+      },
+      "rescale": false,
+      "visibility": true
     }
   ],
   "outliner": [
@@ -51772,7 +55048,88 @@
                 "00000000-0000-4000-8000-0000000004be",
                 "00000000-0000-4000-8000-0000000004bf",
                 "00000000-0000-4000-8000-0000000004c0",
-                "00000000-0000-4000-8000-0000000004c1"
+                "00000000-0000-4000-8000-0000000004c1",
+                {
+                  "name": "Steering wheel • animate ±90°",
+                  "origin": [
+                    -6,
+                    12.4,
+                    -7.55
+                  ],
+                  "color": 3,
+                  "uuid": "00000000-0000-4000-8000-00000000000b",
+                  "export": true,
+                  "children": [
+                    "00000000-0000-4000-8000-0000000004a4",
+                    "00000000-0000-4000-8000-0000000004a5",
+                    "00000000-0000-4000-8000-0000000004a6",
+                    "00000000-0000-4000-8000-0000000004a7",
+                    "00000000-0000-4000-8000-0000000004a8",
+                    "00000000-0000-4000-8000-0000000004a9",
+                    "00000000-0000-4000-8000-0000000004aa",
+                    "00000000-0000-4000-8000-0000000004ab",
+                    "00000000-0000-4000-8000-0000000004ac",
+                    "00000000-0000-4000-8000-0000000004ad",
+                    "00000000-0000-4000-8000-0000000004ae",
+                    "00000000-0000-4000-8000-0000000004af",
+                    "00000000-0000-4000-8000-0000000004b0",
+                    "00000000-0000-4000-8000-0000000004b1",
+                    "00000000-0000-4000-8000-0000000004b2",
+                    "00000000-0000-4000-8000-0000000004b3",
+                    "00000000-0000-4000-8000-0000000004b4",
+                    "00000000-0000-4000-8000-0000000004b5",
+                    "00000000-0000-4000-8000-0000000004b6",
+                    "00000000-0000-4000-8000-0000000004b7",
+                    "00000000-0000-4000-8000-0000000004b8",
+                    "00000000-0000-4000-8000-0000000004b9"
+                  ],
+                  "isOpen": true,
+                  "visibility": true
+                },
+                {
+                  "name": "Automatic shifter • forward/back",
+                  "origin": [
+                    1.2,
+                    8.35,
+                    -1.4
+                  ],
+                  "color": 4,
+                  "uuid": "00000000-0000-4000-8000-00000000000c",
+                  "export": true,
+                  "children": [
+                    "00000000-0000-4000-8000-0000000004ba",
+                    "00000000-0000-4000-8000-0000000004bb",
+                    "00000000-0000-4000-8000-0000000004bc",
+                    "00000000-0000-4000-8000-0000000004bd"
+                  ],
+                  "isOpen": true,
+                  "visibility": true
+                },
+                {
+                  "name": "Hanging Christmas tree",
+                  "origin": [
+                    0,
+                    17,
+                    -6
+                  ],
+                  "color": 2,
+                  "uuid": "00000000-0000-4000-8000-00000000000d",
+                  "export": true,
+                  "children": [
+                    "00000000-0000-4000-8000-0000000004c2",
+                    "00000000-0000-4000-8000-0000000004c3",
+                    "00000000-0000-4000-8000-0000000004c4",
+                    "00000000-0000-4000-8000-0000000004c5",
+                    "00000000-0000-4000-8000-0000000004c6",
+                    "00000000-0000-4000-8000-0000000004c7",
+                    "00000000-0000-4000-8000-0000000004c8",
+                    "00000000-0000-4000-8000-0000000004c9",
+                    "00000000-0000-4000-8000-0000000004ca",
+                    "00000000-0000-4000-8000-0000000004cb"
+                  ],
+                  "isOpen": true,
+                  "visibility": true
+                }
               ],
               "isOpen": true,
               "visibility": true,
@@ -51793,7 +55150,44 @@
               "color": 7,
               "uuid": "00000000-0000-4000-8000-00000000000a",
               "export": true,
-              "children": [],
+              "children": [
+                "00000000-0000-4000-8000-0000000007d0",
+                "00000000-0000-4000-8000-0000000007d1",
+                "00000000-0000-4000-8000-0000000007d2",
+                "00000000-0000-4000-8000-0000000007d3",
+                "00000000-0000-4000-8000-0000000007d4",
+                "00000000-0000-4000-8000-0000000007d5",
+                "00000000-0000-4000-8000-0000000007d6",
+                "00000000-0000-4000-8000-0000000007d7",
+                "00000000-0000-4000-8000-0000000007d8",
+                "00000000-0000-4000-8000-0000000007d9",
+                "00000000-0000-4000-8000-0000000007da",
+                "00000000-0000-4000-8000-0000000007db",
+                "00000000-0000-4000-8000-0000000007dc",
+                "00000000-0000-4000-8000-0000000007dd",
+                "00000000-0000-4000-8000-0000000007de",
+                "00000000-0000-4000-8000-0000000007df",
+                "00000000-0000-4000-8000-0000000007e0",
+                "00000000-0000-4000-8000-0000000007e1",
+                "00000000-0000-4000-8000-0000000007e2",
+                "00000000-0000-4000-8000-0000000007e3",
+                "00000000-0000-4000-8000-0000000007e4",
+                "00000000-0000-4000-8000-0000000007e5",
+                "00000000-0000-4000-8000-0000000007e6",
+                "00000000-0000-4000-8000-0000000007e7",
+                "00000000-0000-4000-8000-0000000007e8",
+                "00000000-0000-4000-8000-0000000007e9",
+                "00000000-0000-4000-8000-0000000007ea",
+                "00000000-0000-4000-8000-0000000007eb",
+                "00000000-0000-4000-8000-0000000007ec",
+                "00000000-0000-4000-8000-0000000007ed",
+                "00000000-0000-4000-8000-0000000007ee",
+                "00000000-0000-4000-8000-0000000007ef",
+                "00000000-0000-4000-8000-0000000007f0",
+                "00000000-0000-4000-8000-0000000007f1",
+                "00000000-0000-4000-8000-0000000007f2",
+                "00000000-0000-4000-8000-0000000007f3"
+              ],
               "isOpen": true,
               "visibility": true,
               "rotation": [
