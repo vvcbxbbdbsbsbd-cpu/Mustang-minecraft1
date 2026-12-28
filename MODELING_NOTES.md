@@ -1,26 +1,27 @@
-# Ford Mustang Shelby GT500 — revised Blockbench model
+# Ford Mustang Shelby GT500 — smooth body and revised cockpit
 
-## Latest revision
-- Reduced front and rear glazing to thin, recessed panes. The windshield atlas tile uses partial alpha so the cockpit remains visible through the front glass.
-- Reduced side window area and added structural pillars and roof rails.
-- Moved all four wheels inward and reduced their width so tyres sit within the body.
-- Added segmented semicircular fender flares and dark inner wheel-arch liners around each tyre.
-- Added continuous closed-door side skins, shoulder covers, sill panels and roof seam caps to close visible gaps.
-- Rebuilt both side mirror mounts with body-mounted bases and support arms. The rear-view mirror is fixed beneath the roof inside the cabin.
-- Rebuilt the cockpit: layered dashboard, gauge cluster, central display, DVD slot, Music controls, paired speakers, glovebox, 67 plaque, HVAC dials, centre tunnel, automatic selector, cupholders, footwell mats, pedals and detailed driver/passenger bucket seats with bolsters, inserts, headrests, belt straps and red piping.
-- Rebuilt the three-spoke steering wheel and hanging Christmas tree.
-- First-person setup contains only two arms (dark sleeves and hands), with no torso.
+## Visual revision
+- Kept the original dark Shelby GT500 silhouette, dual racing stripes, hood scoop, spoiler, rear diffuser and overall proportions.
+- Replaced the large rectangular chassis/hood/door/roof slabs with a multi-section low-poly mesh shell and an arched roof crown. The body profile tapers at the nose and tail, has softer shoulders, and includes shaped wheel-arch cut-outs.
+- Added curved mesh fender lips around all four tyres; the wheel assemblies remain tucked inside the body.
+- Replaced flat glass blocks with thin, two-sided mesh panes fitted to the front/rear windshield frame rails and the side-window openings. The atlas glass swatch is translucent so the cockpit can be seen through the windscreen.
+- Kept the door gaps as narrow visual seam lines rather than open spaces.
+
+## Cockpit rebuilt and repositioned
+- Moved the dashboard/control faces to the cabin-facing side so the screen, gauges and buttons are not pushed out beyond the windshield.
+- Rebuilt the gauge binnacle, three instrument dials, central multimedia display, DVD slot/eject, Music controls, centre vents, stereo speakers, glovebox, 67 plaque, HVAC dials, tunnel, automatic selector, cupholders, footwell mats and pedals.
+- Repositioned the steering wheel pivot and added a short steering column connecting it toward the dashboard.
+- Reattached the rear-view mirror to the roof and kept the hanging Christmas tree below it.
+
+## Steve-inspired driver limbs
+- Added two broad Minecraft-style arms with a turquoise shirt, sleeve cuffs, brown forearms and block hands.
+- Added seated driver legs with blue trousers, articulated knee/shin segments, dark shoes and soles.
+- The pixel-art limb palette is drawn into unused texture-atlas tiles; it follows the familiar Steve colour scheme without importing a third-party skin file.
+- Added a separate `Driver • press accelerator` animation track. Steering and shifter tracks remain independent, allowing the vehicle-side controller to blend them.
 
 ## Files
-- `models/Ford_Mustang_Shelby_GT500.bbmodel` — editable Blockbench project.
-- `textures/mustang_atlas.png` — 128×128 texture atlas; glass uses alpha transparency.
+- `models/Ford_Mustang_Shelby_GT500.bbmodel` — editable Blockbench Generic Model project.
+- `textures/mustang_atlas.png` — 128×128 texture atlas; includes translucent glass and the Steve-inspired limb palette.
 
-## Animation tracks
-- `Steering • turn left 90°`
-- `Steering • turn right 90°`
-- `Automatic transmission • shift`
-
-Steering and gear selector have separate animation groups and can be blended independently by the eventual game-side controller. Both groups are preserved in the Blockbench outliner.
-
-## Format / integration
-The repository still does not specify a Minecraft version, mod loader or runtime entity implementation. This deliverable is a Blockbench free-model project, not yet a compiled Forge/Fabric/NeoForge/Bedrock mod. It has not been tested inside Minecraft.
+## Important format note
+The project is Blockbench **Generic Model / Free** format because it now uses custom mesh geometry for the smoother body and glass. Blockbench documents that Generic Model supports custom meshes, but it is not itself a Minecraft runtime format. This is still an editable modelling source, not a compiled mod. Before exporting to a Minecraft mod, the target version/loader and the required runtime format must be known, and mesh parts may need conversion to supported geometry.
